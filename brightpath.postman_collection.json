@@ -1,0 +1,442 @@
+{
+  "info": {
+    "_postman_id": "66f908c7-1232-40b2-9406-ab15e1864197",
+    "name": "BrightPath Learning API - M00867462",
+    "description": "",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "All Lessons",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://m00867462-after-school.onrender.com/lessons",
+          "protocol": "https",
+          "host": [
+            "m00867462-after-school",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "lessons"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create Order",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"John\",\r\n    \"phone\": \"07123456789\",\r\n    \"lessons\": [\r\n        {\r\n            \"lessonId\": 1001,\r\n            \"spaces\": 2\r\n        },\r\n        {\r\n            \"lessonId\": 1004,\r\n            \"spaces\": 1\r\n        }\r\n    ]\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://m00867462-after-school.onrender.com/orders",
+          "protocol": "https",
+          "host": [
+            "m00867462-after-school",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "orders"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Lesson Availability",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"spaces\": 3\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://m00867462-after-school.onrender.com/lessons/1001",
+          "protocol": "https",
+          "host": [
+            "m00867462-after-school",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "lessons",
+            "1001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Lesson Attributes",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"price\": 45,\r\n    \"location\": \"Hendon\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3001/lessons/1001",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3001",
+          "path": [
+            "lessons",
+            "1001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Nonexistent Lesson",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"spaces\": 3\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://m00867462-after-school.onrender.com/lessons/9999",
+          "protocol": "https",
+          "host": [
+            "m00867462-after-school",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "lessons",
+            "9999"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Restore Lesson Attributes",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"spaces\": 5,\r\n    \"price\": 40,\r\n    \"location\": \"Finchley\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://m00867462-after-school.onrender.com/lessons/1001",
+          "protocol": "https",
+          "host": [
+            "m00867462-after-school",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "lessons",
+            "1001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Search math",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://m00867462-after-school.onrender.com/search?q=math",
+          "protocol": "https",
+          "host": [
+            "m00867462-after-school",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "math"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Search Hendon",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://m00867462-after-school.onrender.com/search?q=Hendon",
+          "protocol": "https",
+          "host": [
+            "m00867462-after-school",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "Hendon"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Search 40",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://m00867462-after-school.onrender.com/search?q=40",
+          "protocol": "https",
+          "host": [
+            "m00867462-after-school",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "40"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Search 5",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://m00867462-after-school.onrender.com/search?q=5",
+          "protocol": "https",
+          "host": [
+            "m00867462-after-school",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "5"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Search MUSIC",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://m00867462-after-school.onrender.com/search?q=MUSIC",
+          "protocol": "https",
+          "host": [
+            "m00867462-after-school",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "MUSIC"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Search xyz",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://m00867462-after-school.onrender.com/search?q=xyz",
+          "protocol": "https",
+          "host": [
+            "m00867462-after-school",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "xyz"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Search \"\"",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://m00867462-after-school.onrender.com/search?q=",
+          "protocol": "https",
+          "host": [
+            "m00867462-after-school",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "search"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": ""
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Teachers",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://m00867462-after-school.onrender.com/teachers",
+          "protocol": "https",
+          "host": [
+            "m00867462-after-school",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "teachers"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Lesson Enrolment",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://m00867462-after-school.onrender.com/enrolment/1001",
+          "protocol": "https",
+          "host": [
+            "m00867462-after-school",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "enrolment",
+            "1001"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Image Not Found",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://m00867462-after-school.onrender.com/images",
+          "protocol": "https",
+          "host": [
+            "m00867462-after-school",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "images"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Static Image Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://m00867462-after-school.onrender.com/images/lightbulb.jpg",
+          "protocol": "https",
+          "host": [
+            "m00867462-after-school",
+            "onrender",
+            "com"
+          ],
+          "path": [
+            "images",
+            "lightbulb.jpg"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
